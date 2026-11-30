@@ -1,8 +1,8 @@
-APClips
 Airliners
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Chatujme.cz
 Codolio
 Cracked Forum
@@ -18,9 +18,7 @@ LinkedIn
 Linktree
 LushStories
 ObservableHQ
-Odysee
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -45,4 +43,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
