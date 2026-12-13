@@ -3,8 +3,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BoardGameGeek
-Carbonmade
 Championat
 Chatujme.cz
 Codolio
@@ -18,9 +16,9 @@ Hubski
 Instapaper
 LinkedIn
 Linktree
+LushStories
 Memrise
 ObservableHQ
-Odysee
 PCGamer
 Rarible
 Realmeye
@@ -30,12 +28,12 @@ RocketTube
 Scribd
 SlideShare
 Spotify
-TikTok
 Trakt
 TryHackMe
 Velomania
 Vero
 Wikipedia
+Wordnik
 YandexMusic
 authorSTREAM
 dailykos
