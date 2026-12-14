@@ -1,8 +1,10 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -19,6 +21,8 @@ Linktree
 LushStories
 Memrise
 ObservableHQ
+Odysee
+Outgress
 PCGamer
 Rarible
 Realmeye
@@ -32,8 +36,6 @@ Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
-Wordnik
 YandexMusic
 authorSTREAM
 dailykos
@@ -45,3 +47,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
