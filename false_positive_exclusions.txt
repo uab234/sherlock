@@ -3,12 +3,14 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
 Codolio
 Cracked Forum
 Discord.bio
 GaiaOnline
+GeeksforGeeks
 Hashnode
 Houzz
 Hubski
@@ -30,9 +32,7 @@ RocketTube
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
-Velog
 Velomania
 Vero
 Wikipedia
